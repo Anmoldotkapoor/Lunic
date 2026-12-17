@@ -21,10 +21,11 @@ const esc = text => String(text).replaceAll('&','&amp;').replaceAll('"','&quot;'
 const money = price => '₹' + price.toLocaleString('en-IN');
 const timing = consultations.find(x => x.separate);
 const phone = model.window.LUNIC_CONFIG.whatsappNumber;
+const moon = 'lunar-hero.webp';
 const logo = origin + 'assets/favicon.svg';
 const brand = { '@type':'Organization', '@id':origin+'#organization', name:'Lunic', url:origin,
   description:'Lunic is a Moon-inspired platform for online Vedic astrology consultations, Tarot readings and traditional sacred objects.',
-  founder:{'@type':'Person',name:'Mukul Rajput'}, logo, telephone:'+' + phone,
+  founder:{'@type':'Person',name:'Mukul Rajput'}, logo, image:origin+'assets/'+moon, telephone:'+' + phone,
   contactPoint:{'@type':'ContactPoint',contactType:'Customer enquiries',telephone:'+' + phone,url:'https://wa.me/'+phone}
 };
 const website = { '@type':'WebSite', '@id':origin+'#website', name:'Lunic', url:origin,
@@ -65,7 +66,6 @@ function metadata(slug, title, description, image, alt, type='WebPage', entities
   return Object.entries(tags).map(([k,v])=>`<meta ${k.startsWith('og:')?'property':'name'}="${k}" content="${esc(v)}">`).join('\n  ') +
     `\n  <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>`;
 }
-const moon = 'lunar-hero.webp';
 const moonAlt = 'Lunic’s moonlit landscape';
 const homeTitle = home.match(/<title>(.*?)<\/title>/)[1].replaceAll('&amp;', '&');
 const homeDescription = home.match(/<meta name="description" content="([^"]+)"/)[1];
