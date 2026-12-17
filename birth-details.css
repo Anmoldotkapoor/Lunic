@@ -1,0 +1,62 @@
+.birth-details { grid-column:1/-1; min-width:0; margin:5px 0; padding:20px 21px 17px; border:1px solid #ad8d704f; background:#b8956410; }
+.birth-details>legend { font-family:var(--serif); font-size:26px; color:#604237; letter-spacing:-.4px; padding:0 9px; margin-left:-9px; }
+.birth-details>legend>span { display:inline-block; font-family:var(--sans); color:#80604b; font-size:9px; letter-spacing:.1px; margin-left:8px; vertical-align:middle; }
+.birth-intro { font-size:12px; line-height:1.8; color:#796150; margin-bottom:20px; }
+.birth-grid { display:grid; grid-template-columns:1fr 1fr; gap:21px 18px; }
+.birth-grid>.field { min-width:0; }
+.birth-details .field>label { color:#755b4c; }
+.birth-details .field>label [data-birth-marker] { color:#80604b; }
+.birth-details .field>.birth-accuracy-label { font-size:10px; margin-top:12px; color:#80604b; }
+.birth-details .field>select[data-birth-accuracy] { font-size:12px; min-height:41px; color:#664b3e; background-color:#eee6d940; }
+.birth-details input:disabled { opacity:.6; cursor:not-allowed; }
+.birth-details [hidden] { display:none !important; }
+.birth-field-hint { display:block; font-size:10px; color:#796150; line-height:1.75; margin-top:8px; }
+.birth-place-field,.birth-details-notes { grid-column:1/-1; }
+.birth-place-search { position:relative; }
+.birth-search-icon { position:absolute; top:13px; left:12px; color:#937055; display:flex; pointer-events:none; }
+.birth-search-icon svg { width:17px; height:17px; }
+.birth-place-search>input { padding-left:37px; width:100%; }
+.birth-place-options { position:absolute; top:100%; left:0; right:0; z-index:5; list-style:none; margin:5px 0 0; padding:5px; background:#f6ede0; border:1px solid #b29576; box-shadow:0 12px 25px #4b2f291a; max-height:265px; overflow-y:auto; overscroll-behavior:contain; }
+.birth-place-options li { padding:0; margin:0; }
+.birth-place-options button { display:flex; align-items:center; gap:12px; text-align:left; width:100%; min-height:61px; padding:11px 10px; color:#604334; border:1px solid transparent; }
+.birth-place-options button:hover,.birth-place-options button[aria-selected="true"] { background:#d8bf9d33; border-color:#b3946f66; }
+.birth-place-options button>svg { width:17px; height:17px; color:#9b754f; }
+.birth-place-options strong { display:block; font-size:13px; font-weight:500; line-height:1.5; }
+.birth-place-options small { display:block; font-size:11px; line-height:1.6; color:#80634f; margin-top:2px; }
+.birth-place-status { color:#796150; font-size:11px; line-height:1.7; margin-top:6px; }
+.birth-place-status:empty { display:none; }
+.birth-location-preview { padding:14px; margin-top:15px; border:1px solid #b0947645; background:#f4eadc66; }
+.birth-location-label { display:flex; align-items:flex-start; gap:10px; }
+.birth-location-label>svg { width:16px; height:16px; margin-top:3px; color:#9b754f; }
+.birth-location-label strong { display:block; font-size:12px; color:#654735; font-weight:500; line-height:1.6; }
+.birth-location-label small { display:block; font-size:10px; color:#796150; line-height:1.7; margin-top:4px; }
+.birth-map-actions { display:flex; flex-wrap:wrap; gap:5px 20px; margin-top:10px; }
+.birth-map-actions :is(button,a) { display:flex; align-items:center; justify-content:space-between; gap:12px; color:#79563e; font-size:11px; min-height:40px; padding:8px 0; }
+.birth-map-actions svg { width:12px; height:12px; }
+.birth-map-frame { margin-top:12px; background:#d9d6c9; border:1px solid #b69c8050; }
+.birth-map-frame iframe { display:block; width:100%; height:215px; border:0; }
+.birth-place-credit { font-size:9px; color:#806a58; line-height:1.8; margin-top:12px; }
+.birth-place-credit a { text-decoration:underline; text-underline-offset:2px; }
+.birth-details-notes textarea { min-height:78px; }
+.birth-privacy-note { font-size:10px; color:#796150; line-height:1.85; margin-top:18px; border-top:1px solid #b0947635; padding-top:14px; }
+@media(max-width:650px) {
+  .birth-details { padding:17px 15px; }
+  .birth-details>legend { font-size:27px; max-width:100%; }
+  .birth-details>legend>span { display:block; margin:5px 0 0; font-size:10px; }
+  .birth-intro { font-size:12px; }
+  .birth-grid { grid-template-columns:1fr; gap:23px; }
+  .birth-details .field>label { font-size:12px; }
+  .birth-details .field>select[data-birth-accuracy] { font-size:16px; min-height:46px; }
+  .birth-details .field>.birth-accuracy-label { font-size:11px; }
+  .birth-field-hint,.birth-place-status { font-size:11px; }
+  .birth-place-search>input { padding-left:36px; }
+  .birth-search-icon { top:14px; }
+  .birth-map-actions { column-gap:16px; }
+  .birth-map-actions :is(button,a) { min-height:44px; font-size:12px; }
+  .birth-location-preview { padding:12px; }
+  .birth-location-label strong { font-size:13px; }
+  .birth-place-credit { font-size:10px; }
+  .birth-privacy-note { font-size:11px; }
+  .birth-details-notes textarea { font-size:16px; }
+  .birth-map-frame iframe { height:205px; }
+}

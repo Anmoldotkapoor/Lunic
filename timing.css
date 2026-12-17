@@ -1,0 +1,93 @@
+/* Chandra Kala: a distinct, lightweight chapter for Vedic timing. */
+.timing-entry { display:inline-flex; align-items:center; gap:8px; }
+.timing-entry svg { width:12px; height:12px; }
+.timing-section { background:#cbb490; color:#30232a; border-top:1px solid #ead4af; border-bottom:1px solid #ead4af; position:relative; overflow:hidden; }
+.timing-shell { max-width:1600px; margin:auto; padding:43px 7% 35px; }
+.timing-topline { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-bottom:25px; border-bottom:1px solid #63473245; font-size:9px; letter-spacing:2px; line-height:1.6; }
+.timing-topline>span:first-child { font-size:12px; letter-spacing:3px; font-weight:600; }
+.timing-hero { display:grid; grid-template-columns:1.5fr 1fr; align-items:center; gap:55px; padding:55px 0 50px; }
+.timing-intro h2 { font-size:clamp(56px,6.1vw,95px); font-weight:500; letter-spacing:-3.5px; line-height:1.02; }
+.timing-intro h2 em { color:#674534; }
+.timing-intro>p { max-width:480px; margin-top:25px; font-size:14px; line-height:1.85; color:#594334; }
+.timing-seal { position:relative; text-align:center; padding:58px 20px; justify-self:center; width:100%; max-width:365px; display:flex; flex-direction:column; align-items:center; }
+.timing-seal-orbit { position:absolute; width:270px; height:270px; border:1px solid #70553a60; border-radius:50%; top:50%; left:50%; transform:translate(-50%,-50%) rotate(-25deg); pointer-events:none; }
+.timing-seal-orbit:before { content:''; position:absolute; inset:10px -25px; border:1px solid #70553a40; border-radius:50%; transform:rotate(62deg); }
+.timing-seal-orbit>span { position:absolute; top:14px; left:26px; width:34px; height:34px; background:#604431; border-radius:50%; box-shadow:inset 10px 3px 0 #e7cfaa; }
+.timing-seal-orbit>i { position:absolute; bottom:7px; right:65px; width:6px; height:6px; border-radius:50%; background:#6e4e37; }
+.timing-seal>span:first-of-type { font-size:7px; letter-spacing:2px; }
+.timing-seal>strong { display:block; font:72px/1.15 var(--serif); letter-spacing:-2px; margin:9px 0 5px; }
+.timing-seal>small { font-size:11px; line-height:1.6; }
+.timing-seal .timing-seal-note { font-size:8px; margin-top:21px; line-height:1.6; color:#664c36; }
+.timing-planner { display:grid; grid-template-columns:1fr 1.15fr; background:#261c25; color:#e9d7bb; border:1px solid #4c3540; }
+.timing-occasion-column { padding:32px; border-right:1px solid #c6a88230; }
+.timing-step { display:flex; align-items:center; gap:12px; color:#c8ad8d; font-size:8px; letter-spacing:1.6px; line-height:1.7; }
+.timing-step>span { color:#98785c; }
+.timing-occasions { display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:26px; }
+.timing-occasions>button { min-height:94px; border:1px solid #ba977344; padding:16px; text-align:left; font-size:12px; line-height:1.5; position:relative; transition:background .2s,border-color .2s,color .2s; }
+.timing-occasions>button>span { display:block; color:#b29577; font-size:8px; margin-bottom:13px; }
+.timing-occasions>button svg { position:absolute; width:15px; height:15px; right:12px; top:15px; color:#bca07e; }
+.timing-occasions>button:hover { border-color:#d0b18a; background:#49333b; }
+.timing-occasions>button[aria-pressed="true"] { background:#dfc6a0; color:#35252b; border-color:#dfc6a0; }
+.timing-occasions>button[aria-pressed="true"] :is(span,svg) { color:#755238; }
+.timing-orbit-label { display:flex; align-items:center; gap:9px; color:#bfa488; font-size:9px; line-height:1.6; margin-top:22px; }
+.timing-orbit-dot { width:5px; height:5px; border-radius:50%; background:#ccb18e; }
+.timing-detail { display:flex; flex-direction:column; padding:32px 38px; background:linear-gradient(135deg,#59403655,transparent 80%); }
+.timing-detail-copy { min-height:213px; }
+.timing-detail h3 { font-size:36px; letter-spacing:-.6px; line-height:1.13; margin:25px 0 16px; max-width:370px; }
+.timing-detail-copy p { font-size:12px; line-height:1.85; color:#c2afa7; max-width:410px; }
+.timing-requirements { display:flex; flex-wrap:wrap; gap:13px; margin:24px 0; padding-top:18px; border-top:1px solid #b5927533; }
+.timing-requirements>span { font-size:9px; color:#d2bba0; display:flex; align-items:center; gap:6px; }
+.timing-requirements i { color:#a3856b; font-size:7px; font-style:normal; }
+.timing-enquire.button { justify-content:space-between; width:100%; min-height:52px; color:#31232a; background:#dfc6a0; border-color:#dfc6a0; font-size:12px; margin-top:auto; }
+.timing-enquire.button:hover { background:#eed9b7; border-color:#eed9b7; }
+.timing-appointment-note { font-size:9px; line-height:1.7; color:#bca49a; margin-top:12px; }
+.timing-panchanga { display:grid; grid-template-columns:.75fr 1.25fr; gap:38px; padding:30px 0 24px; border-bottom:1px solid #63473245; }
+.timing-panchanga>div>span { font-size:7px; letter-spacing:1.5px; font-weight:600; line-height:1.7; }
+.timing-panchanga p { font-size:11px; line-height:1.8; color:#604b3a; margin-top:10px; max-width:340px; }
+.timing-elements { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }
+.timing-elements>span { font-size:8px!important; font-weight:400!important; letter-spacing:0!important; line-height:1.7; color:#634b36; }
+.timing-elements b { display:block; font:22px/1.4 var(--serif); color:#3e2c2b; margin-bottom:6px; }
+.timing-care { color:#664e3b; font-size:9px; line-height:1.8; padding-top:17px; }
+.timing-form-fields { margin:0; padding:20px; border:1px solid #ac8d6c60; background:#d5b88b12; }
+.timing-form-fields legend { padding:0 7px; font-family:var(--serif); font-size:24px; color:#5b3e32; }
+.timing-form-fields legend>span { display:block; font:8px var(--sans); color:#8c7055; margin-top:5px; }
+.timing-form-fields .field { margin-bottom:17px; }
+.timing-form-fields small,.timing-form-fields>p { display:block; color:#80654f; font-size:10px; line-height:1.75; margin-top:6px; }
+@media(max-width:1000px) {
+  .timing-hero { grid-template-columns:1.3fr 1fr; gap:25px; }
+  .timing-intro h2 { font-size:65px; }
+  .timing-occasion-column,.timing-detail { padding:25px; }
+  .timing-panchanga { grid-template-columns:1fr; gap:24px; }
+  .timing-panchanga p { max-width:600px; }
+}
+@media(max-width:650px) {
+  .timing-shell { padding:29px 7% 28px; }
+  .timing-topline { gap:10px; flex-wrap:wrap; font-size:7px; letter-spacing:1px; padding-bottom:19px; }
+  .timing-topline>span:first-child { flex-basis:100%; font-size:11px; letter-spacing:2.5px; }
+  .timing-hero { grid-template-columns:1fr; gap:18px; padding:32px 0 34px; }
+  .timing-intro h2 { font-size:clamp(46px,11.7vw,66px); letter-spacing:-2px; }
+  .timing-intro>p { font-size:13px; margin-top:20px; }
+  .timing-seal { padding:37px 10px; margin-top:7px; max-width:320px; }
+  .timing-seal-orbit { width:225px; height:225px; }
+  .timing-seal-orbit:before { inset:15px -14px; }
+  .timing-seal>strong { font-size:66px; }
+  .timing-seal>small { font-size:10px; }
+  .timing-seal .timing-seal-note { font-size:7px; margin-top:16px; }
+  .timing-planner { grid-template-columns:1fr; }
+  .timing-occasion-column { padding:24px 18px; border-right:0; border-bottom:1px solid #c6a88230; }
+  .timing-step { font-size:7px; letter-spacing:1.1px; gap:9px; }
+  .timing-occasions { gap:8px; margin-top:20px; }
+  .timing-occasions>button { padding:13px 11px; min-height:91px; font-size:11px; }
+  .timing-occasions>button svg { width:13px; height:13px; top:13px; right:10px; }
+  .timing-detail { padding:25px 20px; }
+  .timing-detail h3 { font-size:32px; margin-top:22px; }
+  .timing-detail-copy { min-height:220px; }
+  .timing-detail-copy p { font-size:12px; }
+  .timing-requirements { gap:12px; }
+  .timing-enquire.button { min-height:52px; padding:16px; }
+  .timing-elements { grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px 10px; }
+  .timing-elements b { font-size:23px; margin-bottom:3px; }
+  .timing-care { font-size:10px; }
+  .timing-form-fields { padding:16px; min-width:0; }
+  .timing-form-fields .field :is(input,select,textarea) { font-size:16px; }
+}

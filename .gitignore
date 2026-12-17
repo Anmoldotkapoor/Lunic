@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+output/
+*.log
+_site/
+.env
+.env.*
+!.env.example
+assets/image-prompts.json
+assets/**/generation-prompts.json

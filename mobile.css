@@ -1,0 +1,61 @@
+/* Comfortable controls and readable forms on phones. */
+@media(max-width:1100px) {
+  .header-cta { display:none; }
+}
+@media(max-width:650px) {
+  .site-header .header-actions { gap:6px; }
+  .site-header .icon-button { width:44px; height:44px; }
+  .site-header .bag-count { right:0; top:1px; }
+  .dialog-close { width:44px; height:44px; top:4px; right:4px; }
+  .main-dialog { max-height:calc(100dvh - 24px); overscroll-behavior:contain; }
+  .field input,.field textarea,.field select,.collection-search input,.rudraksha-mukhi-label select { font-size:16px; min-height:46px; }
+  .field label { font-size:11px; }
+  .inquiry-form>.button,.inquiry-actions>.button,.dialog-product-copy>.button { min-height:48px; font-size:12px; }
+  .collection-filters { flex-wrap:wrap; gap:4px 18px; }
+  .collection-filters .filter { min-height:44px; padding:10px 0; font-size:11px; }
+  .product-inquiry :is(button,a) { display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; min-height:44px; font-size:11px; line-height:1.45; text-align:left; }
+  .product-inquiry svg { width:12px; height:12px; }
+  .save-product { width:44px; height:44px; }
+  .product-tag { max-width:calc(100% - 64px); }
+  .product-title-row>button:first-child { width:100%; min-width:0; min-height:44px; }
+  .product-title-row .product-open { display:none; }
+  .product-zoom,.phase-select button,.lunar-scrubber-footer button { min-width:44px; min-height:44px; }
+  .text-link { min-height:44px; }
+  .product-subtitle { font-size:11px; color:#7b6254; }
+  .collection-subfilters button,.rudraksha-origins button,.rudraksha-origin-switch button,.vastu-family-options button { min-height:44px; }
+  .collection-pagination .button { min-height:48px; }
+  .faq-list summary { min-height:56px; line-height:1.6; padding-right:5px; }
+  .motion-control { width:44px; height:44px; min-height:44px; }
+  .back-to-top { width:44px; height:44px; }
+  .finder-option { min-height:65px; }
+  .finder-option small { font-size:11px; color:#795e49; }
+  .form-note { font-size:12px; color:#796150; }
+  .finder-back { min-height:44px; }
+  .footer-credit { padding-bottom:86px; }
+}
+/* Keep navigation reachable on short phones and after orientation changes. */
+.mobile-nav { max-height:calc(100dvh - 100%); overflow-y:auto; overscroll-behavior:contain; }
+@media(min-width:651px) { .mobile-nav { display:none; } }
+
+/* Preserve native touch momentum; section links use the browser's smooth scroll. */
+.reading-mobile-hint>span:first-child { display:flex; align-items:center; gap:6px; }
+.reading-mobile-hint svg { width:13px; height:13px; }
+.finder-back svg { width:14px; height:14px; }
+.hero-compass strong>svg { width:16px; height:16px; }
+@media(max-width:900px), (pointer:coarse) {
+  .site-header,.motion-control,.back-to-top,.hero-compass,.product-zoom,
+  .reading-mobile-bookbar:not([hidden]),.main-dialog::backdrop { backdrop-filter:none; -webkit-backdrop-filter:none; }
+  .site-header,.site-header.scrolled { background:#21181f; }
+  .reading-mobile-bookbar:not([hidden]) { background:#eee6d9; }
+  .main-dialog::backdrop { background:#140d18c9; }
+  body[data-motion="on"] .hero-art,
+  body[data-motion="on"] :is(.compass-orbit,.compass-orbit>span,.philosophy-orbit,.philosophy-moon,.phase-orbit,.phase-spark,.closing-star,.reading-orbit,.cosmos-star) { animation:none; }
+  .hero-art { animation:none; translate:none; transform:none; }
+  body[data-motion="on"] .hero-line { animation-name:lunic-rise; animation-duration:.45s; animation-delay:0s; }
+  body[data-motion="on"] .hero :is(.eyebrow,.hero-content>p,.hero-description,.hero-buttons,.hero-signature) { animation-duration:.4s; animation-delay:0s; }
+  .js-reveals .reveal { opacity:1; transform:none; transition:none; }
+  .product-image,.product-image:hover,.button:hover,.finder-option:hover,.consultation-card:hover { transform:none; box-shadow:none; }
+  .product-image img { transition:none; }
+  .reading-phase-rail { scroll-snap-type:x proximity; }
+  .interactive-moon { box-shadow:0 0 25px #c1a58038; }
+}

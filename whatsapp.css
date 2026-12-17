@@ -1,0 +1,32 @@
+.whatsapp-chat { position:fixed; right:22px; bottom:calc(22px + env(safe-area-inset-bottom)); z-index:28; display:flex; align-items:center; justify-content:center; gap:11px; min-height:56px; padding:13px 19px 13px 15px; border:1px solid #8bc6a780; border-radius:32px; background:#1f6d4b; color:#fff9ee; box-shadow:0 7px 26px #0c241f45; transition:background .2s,transform .2s,box-shadow .2s; }
+.whatsapp-chat[hidden] { display:none; }
+.whatsapp-chat>svg { width:28px; height:28px; stroke-width:1.5; }
+.whatsapp-chat>span { font-size:12px; font-weight:500; letter-spacing:.15px; white-space:nowrap; }
+.whatsapp-chat:hover { background:#185e40; box-shadow:0 9px 30px #0c241f55; transform:translateY(-2px); }
+.whatsapp-chat:focus-visible { outline:2px solid #d8bd98; outline-offset:5px; }
+/* A compact dock keeps the chat control clear of content while browsing. */
+body:has(.site-header.scrolled) .whatsapp-chat { width:56px; height:56px; min-height:56px; padding:13px; }
+body:has(.site-header.scrolled) .whatsapp-chat>span { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+.back-to-top { bottom:calc(92px + env(safe-area-inset-bottom)); }
+body.dialog-open .whatsapp-chat,body:has(.menu-button[aria-expanded="true"]) .whatsapp-chat { display:none; }
+@media(max-width:700px) {
+  .whatsapp-chat { width:56px; height:56px; min-height:56px; padding:13px; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); }
+  .whatsapp-chat>span { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+  .back-to-top { right:22px; bottom:calc(86px + env(safe-area-inset-bottom)); }
+  body.reading-bar-visible .whatsapp-chat { right:12px; bottom:calc(9px + env(safe-area-inset-bottom)); z-index:30; }
+  body.reading-bar-visible .reading-mobile-bookbar:not([hidden]) { padding-left:16px; padding-right:84px; gap:12px; }
+  body.reading-bar-visible .reading-mobile-bookbar>div { min-width:0; }
+  body.reading-bar-visible .reading-mobile-bookbar strong { font-size:18px; }
+  body.reading-bar-visible .reading-mobile-bookbar>button { padding:12px 14px; gap:12px; flex-shrink:0; }
+  body.reading-bar-visible .back-to-top { visibility:hidden; }
+}
+body[data-motion="off"] .whatsapp-chat:hover { transform:none; }
+@media(prefers-reduced-motion:reduce) {
+  .whatsapp-chat { transition:none; }
+  .whatsapp-chat:hover { transform:none; }
+}
+.product-inquiry a[data-whatsapp-product] { justify-content:flex-start; gap:7px; }
+.product-inquiry a[data-whatsapp-product]>svg { width:17px; height:17px; flex-shrink:0; stroke-width:1.6; color:#26734d; }
+.product-inquiry a[data-whatsapp-product]>span { min-width:0; }
+.button:has(use[href="#i-whatsapp"]) { justify-content:center; gap:10px; }
+.button:has(use[href="#i-whatsapp"])>svg { width:20px; height:20px; flex-shrink:0; stroke-width:1.6; }
